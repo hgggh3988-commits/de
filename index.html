@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ديجا ✨</title>
+<style>
+*{margin:0;box-sizing:border-box;font-family:Tahoma,sans-serif}
+body{background:#0d0d1a;color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center}
+.card{text-align:center;padding:40px 28px;background:#ffffff10;border:1px solid #a855f766;border-radius:24px;max-width:90vw;box-shadow:0 0 40px #a855f740}
+.emoji{font-size:64px;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px)}}
+h1{font-size:54px;margin:14px 0 2px;background:linear-gradient(90deg,#a855f7,#ec4899,#f59e0b);-webkit-background-clip:text;color:transparent}
+.sub{color:#c4b5fd;margin-bottom:20px}
+p{line-height:1.9;color:#e5e7eb}
+button{margin-top:24px;background:linear-gradient(90deg,#a855f7,#ec4899);color:#fff;border:0;padding:14px 34px;font-size:17px;border-radius:999px;cursor:pointer}
+audio{margin-top:22px;width:100%}
+#msg{margin-top:18px;color:#fbbf24;font-size:19px;min-height:28px}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="emoji">🌙</div>
+<h1>ديجا</h1>
+<div class="sub">خديجة ✨</div>
+<p>في ناس وجودهم زي النجوم، هاديين بس نورهم واصل لكل حتة.<br>وانتي من الناس دي يا ديجا 💜</p>
+<button onclick="go()">دوسي هنا 🎁</button>
+<div id="msg"></div>
+<audio controls src="song.mp3"></audio>
+</div>
+<script>
+const m=['انتي أجمل صدفة 💜','ضحكتك بتنور اليوم ✨','خليكي دايمًا مبسوطة يا ديجا 🌙','وجودك بيفرق بجد 💫'];let n=0;
+function go(){msg.textContent=m[n++%m.length]}
+</script>
+</body>
+</html>
